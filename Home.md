@@ -38,6 +38,8 @@ Les clés du 1er étage et du 3e étage n'étaient pas disponibles, puisque les 
 
 Pas de clé sur le 2e étage, mais un digicode.
 
+*À savoir :* $\color{red}{Monsieur et Madame CONTANT se sont installé un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)
+
 ### Pièces du contentieux
 
 4 mai 2023 : Commandement de payer (Avalle Associés, renotifié le 25 mai 2023 par Heldt-Claire-Le Maric)
