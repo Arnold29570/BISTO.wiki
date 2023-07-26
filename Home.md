@@ -18,7 +18,7 @@ Welcome to the BISTO wiki, that gives access to the appendix of the note BISTO
 - le renouvellement du bail intervenue le 18 décembre 2012, 
 
 	- pour les mêmes locaux
-	- pour un loyer annuel de 46.100 Euros (soit, compte-tenu de l'inflation valorisé 52 369,79 Euros en 2022, soit une augmentation d'environ 147,5%.)
+	- pour un loyer annuel de 46.100 Euros (soit, compte-tenu de l'inflation valorisé 52 369,79 Euros en 2022, **soit une augmentation d'environ 147,5%**.)
 	- avec la demande que soit respectée la clause que le loyer de sous-location n'excède pas le loyer de la location, étage par étage (au prorata)
 
 #### Clause de Droit de passage et situation actuelle du 5e étage
@@ -38,7 +38,7 @@ Les clés du 1er étage et du 3e étage n'étaient pas disponibles, puisque les 
 
 Pas de clé sur le 2e étage, mais un digicode.
 
-*À savoir :* $\color{red}{Monsieur et Madame CONTANT se sont installé un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)
+*À savoir :* <span style="color:red"> Monsieur et Madame CONTANT se sont installé un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)</span>
 
 ### Pièces du contentieux
 
