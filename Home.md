@@ -4,19 +4,34 @@ Pièces pour la note BISTO
 
 ### Bail entre MEGICO et BISTO
 
-Bail initial le 30 mai 2000
+30 mai 2000 : Bail initial 
 [BAIL MEGICO BISTO 2000 signe 2.pdf](https://github.com/Arnold7829/BISTO/files/12169298/BAIL.MEGICO.BISTO.2000.signe.2.pdf)
 
-Bail renouvelé le 18 décembre 2012 pour une durée de 12 années
+18 décembre 2012 : Bail renouvelé pour une durée de 12 années
 [RENOUVELLEMENT_BAIL_MEGICO_20121218.pdf](https://github.com/Arnold7829/BISTO/files/12169301/RENOUVELLEMENT_BAIL_MEGICO_20121218.pdf)
 
+#### Détails du bail
 
+- le bail initialement conclu en le 30 Mai 2000 enregistré le 1 Août 2000 entre les sociétés MEGICO (le bailleur) et BISTO (le preneur)
+
+	- pour une superficie d'environ 192 m2 (locaux du premier au 5e étage)
+	- pour un loyer annuel de 99.000 Francs (soit, **15 092,45 Euros de l'an 2000**, et, compte-tenu de l'inflation valorisés 21 157,77 Euros en 2022.)
+
+- le renouvellement du bail intervenue le 18 décembre 2012, 
+
+	- pour les mêmes locaux
+	- pour un loyer annuel de 46.100 Euros (soit,, compte-tenu de l'inflation valorisé 52 369,79 Euros en 2022, soit une augmentation d'environ 147,5%.)
+	- avec la demande que soit respectée la clause que le loyer de sous-location n'excède pas le loyer de la location, étage par étage (au prorata)
 
 ### Pièces du contentieux
 
-Proposition de restitution amiable des locaux, incluant un décompte de loyers jusqu'en 2024 : 
+4 mai 2023 : Commandement de payer (Avalle Associés, renotifié le 25 mai 2023 par Heldt-Claire-Le Maric)
+[CMD payer a BISTO.pdf](https://github.com/Arnold7829/BISTO/files/12169531/CMD.payer.a.BISTO.pdf)
+
+
+6 juin 2023 : Proposition de restitution amiable des locaux, incluant un décompte de loyers jusqu'en 2024 : 
 [Foncia 200623.pdf](https://github.com/Arnold7829/BISTO/files/12169229/Foncia.200623.pdf)
 
 
-Email d'Evelyne le 24 juillet 2023 qui désire changer les clés :
+24 juillet 2023 : Email d'Evelyne qui désire changer les clés :
 [Email_Evelyne_20230724_TR_Locaux_du_5.pdf](https://github.com/Arnold7829/BISTO/files/12169233/Email_Evelyne_20230724_TR_Locaux_du_5.pdf)
