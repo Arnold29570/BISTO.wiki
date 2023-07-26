@@ -27,7 +27,16 @@ Welcome to the BISTO wiki, that gives access to the appendix of the note BISTO
 
   > L’accès des locaux 7 & 9 rue St Germain l’Auxerrois s’effectue par l’escalier et par l’ascenceur desservant l’immeuble, situé 3 rue St Germain l’Auxerrois, appartenant au bailleur. Pour aller du palier du 2e étage aux locaux loués ci-dessus dans les immeubles 7 et 9 rue St Germain l’Auxerrois, il faut passer au même étage par l’immeuble 5 rue St Germain l’Auxerrois, situé entre les immeubles 3 & 7 et, ce, en vertu d’une servitude de passage dont jouit le bailleur, qui est mentionnée dans l’acte notarié d’acquisition du 6 Avril 1973. 
 
-13 mai 2020
+13 mai 2020 : Arnold Chassagnon donne les clés appartenant à la société DE l'ANGELUS, suite au décès de feu Albert CHASSAGNON à sa soeur, les clés des boites à lettres, 
+
+- du 4e étage (vacant)
+- du 5e étage (locaux utilisés par Feu Albert CHASSAGNON)
+   - Arnold en conserve un jeu de clés, car BISTO détient ses archives dans le local du 5e étage
+- du 6e étage (locaux utilisés par la secrétaire Feu Albert CHASSAGNON)
+
+Les clés du 1er étage et du 3e étage n'étaient pas disponibles, puisque les locaux 3-7-9 sur ces étages étaient loués, et le local 5 sur ces étages étaient sous loués (le tout sous la gestion de FONCIA)
+
+Pas de clé sur le 2e étage, mais un digicode.
 
 ### Pièces du contentieux
 
