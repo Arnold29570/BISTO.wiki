@@ -38,7 +38,7 @@ Les clés du 1er étage et du 3e étage n'étaient pas disponibles, puisque les 
 
 Pas de clé sur le 2e étage, mais un digicode.
 
-*À savoir :* <span style="color:red"> Monsieur et Madame CONTANT se sont installé un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)</span>
+*À savoir :* $\textcolor{gold}{\textrm{Monsieur et Madame CONTANT se sont installés un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)}}$
 
 ### Pièces du contentieux
 
@@ -52,3 +52,11 @@ Pas de clé sur le 2e étage, mais un digicode.
 
 24 juillet 2023 : Email d'Evelyne qui désire changer les clés :
 [Email_Evelyne_20230724_TR_Locaux_du_5.pdf](https://github.com/Arnold7829/BISTO/files/12169233/Email_Evelyne_20230724_TR_Locaux_du_5.pdf)
+
+
+26 juillet 2023 : Email à Evelyne pour interdire de changer les clés :
+[Reponse a Evelyne interdisant changement cles des Locaux du 5.pdf](https://github.com/Arnold7829/BISTO/files/12179498/Reponse.a.Evelyne.interdisant.changement.cles.des.Locaux.du.5.pdf)
+
+
+26 juillet 2023 : Email à Foncia pour refuser l'arrangement dit amiable et demander la protection des droits du locataire 👍 
+[Reponse a Mme MICHAUD RESILIATION AMIABLE DU CONTRAT DE BAIL  FONCIA  BISTO.pdf](https://github.com/Arnold7829/BISTO/files/12179499/Reponse.a.Mme.MICHAUD.RESILIATION.AMIABLE.DU.CONTRAT.DE.BAIL.FONCIA.BISTO.pdf)
