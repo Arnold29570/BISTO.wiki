@@ -24,7 +24,7 @@ Welcome to the BISTO wiki, that gives access to the appendix of the note BISTO
 #### Clause de Droit de passage et situation actuelle du 5e étage
 
  6 Avril 1973 : Les locaux  7 & 9 rue St Germain l’Auxerrois ont été acquis par feu Albert CHASSAGNON, avec un droit de passage par le 5 rue St Germain l'Auxerrois. D'où la clause suivante valide dans les baux de l'ANGELUS quand elle loue ses locaux, ou de l'ANGELUS quand elle dispose de ses locaux 
-[Contrat de vente de 1973.pdf](https://github.com/Arnold7829/BISTO/files/12179539/RCP_9auxerrois.pdf)
+(cf. [contrat de vente de 1973](https://github.com/Arnold7829/BISTO/files/12179539/RCP_9auxerrois.pdf))
 
 
   > L’accès des locaux 7 & 9 rue St Germain l’Auxerrois s’effectue par l’escalier et par l’ascenceur desservant l’immeuble, situé 3 rue St Germain l’Auxerrois, appartenant au bailleur. Pour aller du palier du 2e étage aux locaux loués ci-dessus dans les immeubles 7 et 9 rue St Germain l’Auxerrois, il faut passer au même étage par l’immeuble 5 rue St Germain l’Auxerrois, situé entre les immeubles 3 & 7 et, ce, en vertu d’une servitude de passage dont jouit le bailleur, qui est mentionnée dans l’acte notarié d’acquisition du 6 Avril 1973. 
