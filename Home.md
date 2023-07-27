@@ -23,7 +23,9 @@ Welcome to the BISTO wiki, that gives access to the appendix of the note BISTO
 
 #### Clause de Droit de passage et situation actuelle du 5e étage
 
- 6 Avril 1973 : Les locaux  7 & 9 rue St Germain l’Auxerrois ont été acquis par feu Albert CHASSAGNON, avec un droit de passage par le 5 rue St Germain l'Auxerrois. D'où la clause suivante valide dans les baux de l'ANGELUS quand elle loue ses locaux, ou de l'ANGELUS quand elle dispose de ses locaux
+ 6 Avril 1973 : Les locaux  7 & 9 rue St Germain l’Auxerrois ont été acquis par feu Albert CHASSAGNON, avec un droit de passage par le 5 rue St Germain l'Auxerrois. D'où la clause suivante valide dans les baux de l'ANGELUS quand elle loue ses locaux, ou de l'ANGELUS quand elle dispose de ses locaux 
+[Contrat de vente de 1973.pdf](https://github.com/Arnold7829/BISTO/files/12179539/RCP_9auxerrois.pdf)
+
 
   > L’accès des locaux 7 & 9 rue St Germain l’Auxerrois s’effectue par l’escalier et par l’ascenceur desservant l’immeuble, situé 3 rue St Germain l’Auxerrois, appartenant au bailleur. Pour aller du palier du 2e étage aux locaux loués ci-dessus dans les immeubles 7 et 9 rue St Germain l’Auxerrois, il faut passer au même étage par l’immeuble 5 rue St Germain l’Auxerrois, situé entre les immeubles 3 & 7 et, ce, en vertu d’une servitude de passage dont jouit le bailleur, qui est mentionnée dans l’acte notarié d’acquisition du 6 Avril 1973. 
 
@@ -58,5 +60,5 @@ Pas de clé sur le 2e étage, mais un digicode.
 [Reponse a Evelyne interdisant changement cles des Locaux du 5.pdf](https://github.com/Arnold7829/BISTO/files/12179498/Reponse.a.Evelyne.interdisant.changement.cles.des.Locaux.du.5.pdf)
 
 
-26 juillet 2023 : Email à Foncia pour refuser l'arrangement dit amiable et demander la protection des droits du locataire 👍 
+26 juillet 2023 : Email à Foncia pour refuser l'arrangement dit amiable et demander la protection des droits du locataire : 
 [Reponse a Mme MICHAUD RESILIATION AMIABLE DU CONTRAT DE BAIL  FONCIA  BISTO.pdf](https://github.com/Arnold7829/BISTO/files/12179499/Reponse.a.Mme.MICHAUD.RESILIATION.AMIABLE.DU.CONTRAT.DE.BAIL.FONCIA.BISTO.pdf)
