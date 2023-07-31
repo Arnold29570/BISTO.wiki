@@ -51,8 +51,6 @@ Les clés du 1er étage et du 3e étage n'étaient pas disponibles, puisque les 
 
 Pas de clé sur le 2e étage, mais un digicode.
 
-*À savoir :* $\textcolor{gold}{\textrm{Monsieur et Madame CONTANT se sont installés un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)}}$
-
 #### Concernant le 5e étage
 
 C'est la pièce où BISTO détient ses archives, ainsi que les archives des sociétés familiales Albert CHASSAGNON
@@ -64,6 +62,8 @@ C'est la pièce où BISTO détient ses archives, ainsi que les archives des soci
 
 - finJuillet 2023 : Evelyne indique dans l'Email où elle annonce qu'elle va réaliser l'expulsion qu'il n'y a «que de très vieilles et poussiéreuses archives de notre père ou de sociétés familiales». Or il y a en particulier les livres de la sociétés JICA GESTION 
 
+
+*À savoir :* $\textcolor{gold}{\textrm{Monsieur et Madame CONTANT se sont installés courant 2021 un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)}}$
 
 ### Pièces du contentieux
 
