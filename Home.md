@@ -62,3 +62,8 @@ Pas de clé sur le 2e étage, mais un digicode.
 
 26 juillet 2023 : Email à Foncia pour refuser l'arrangement dit amiable et demander la protection des droits du locataire : 
 [Reponse a Mme MICHAUD RESILIATION AMIABLE DU CONTRAT DE BAIL  FONCIA  BISTO.pdf](https://github.com/Arnold7829/BISTO/files/12179499/Reponse.a.Mme.MICHAUD.RESILIATION.AMIABLE.DU.CONTRAT.DE.BAIL.FONCIA.BISTO.pdf)
+
+30 juillet 2023 : Email d'Evelyne intitulé «BISTO SANS DROIT NI TITRE» dans lequel Evelyne indique qes termes de mon précédent mail restent donc valables.
+[Email_Evelyne_BISTO SANS DROIT NI TITRE.pdf](https://github.com/Arnold29570/BISTO/files/12212379/Email_Evelyne_BISTO.SANS.DROIT.NI.TITRE.pdf)
+
+
