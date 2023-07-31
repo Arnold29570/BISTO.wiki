@@ -1,5 +1,9 @@
 Welcome to the BISTO wiki, that gives access to the appendix of the note BISTO
 
+### BISTO
+10 juillet 2012 : dernière révision des statuts de la SAS BISTO RCS PARIS 428 295 182
+[BISTO - STATUTS SAS MAJ 2012.pdf](https://github.com/Arnold29570/BISTO/files/12212393/BISTO.-.STATUTS.SAS.MAJ.2012.pdf)
+
 ### Bail entre MEGICO et BISTO
 
 30 mai 2000 : Bail initial 
