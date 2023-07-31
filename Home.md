@@ -4,6 +4,13 @@ Welcome to the BISTO wiki, that gives access to the appendix of the note BISTO
 10 juillet 2012 : dernière révision des statuts de la SAS BISTO RCS PARIS 428 295 182
 [BISTO - STATUTS SAS MAJ 2012.pdf](https://github.com/Arnold29570/BISTO/files/12212393/BISTO.-.STATUTS.SAS.MAJ.2012.pdf)
 
+Actionariat : 3 associés possédant ensemble 800 parts
+
+- Indivision Albert CHASSAGNON : 392 parts
+- Evelyne CHASSAGNON : 1 part 
+- Arnold CHASSAGNON :  407 pars
+
+
 ### Bail entre MEGICO et BISTO
 
 30 mai 2000 : Bail initial 
