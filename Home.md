@@ -89,7 +89,7 @@ C'est la pièce où BISTO détient ses archives, ainsi que les archives des soci
 30 juillet 2023 : Email d'Evelyne intitulé «BISTO SANS DROIT NI TITRE» dans lequel Evelyne indique qes termes de mon précédent mail restent donc valables.
 [Email_Evelyne_BISTO SANS DROIT NI TITRE.pdf](https://github.com/Arnold29570/BISTO/files/12212379/Email_Evelyne_BISTO.SANS.DROIT.NI.TITRE.pdf)
 
-31 juillet 2023 : Email d'Evelyne intitulé L'ANGELUS/BISTO restitution des locaux, dans lequel Evelyne indique que FONCIA ne se laissera pas impressionné par tes rodomontades, qui prouvent que tu es à court d’arguments, et qui, à l’inefficacité, ajoutent le ridicule.
+31 juillet 2023 : Email d'Evelyne intitulé L'ANGELUS/BISTO restitution des locaux, dans lequel Evelyne indique que «FONCIA ne se laissera pas impressionné par tes rodomontades, qui prouvent que tu es à court d’arguments, et qui, à l’inefficacité, ajoutent le ridicule.» $\textcolor{red}{\textrm{(impressionner ?)}}$
 [Email_Evelyne_LANGELUSBISTO restitution des locaux.pdf](https://github.com/Arnold29570/BISTO/files/12212864/Email_Evelyne_LANGELUSBISTO.restitution.des.locaux.pdf)
 
 
