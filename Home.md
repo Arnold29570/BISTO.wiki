@@ -32,7 +32,7 @@ Actionariat : 3 associés possédant ensemble 800 parts
 	- pour un loyer annuel de 46.100 Euros (soit, compte-tenu de l'inflation valorisé 52 369,79 Euros en 2022, **soit une augmentation d'environ 147,5%**.)
 	- avec la demande que soit respectée la clause que le loyer de sous-location n'excède pas le loyer de la location, étage par étage (au prorata)
 
-#### Clause de Droit de passage et situation actuelle du 5e étage
+#### Clause de Droit de passage et situation actuelle de tous les étages (et en particulier du 5e étage)
 
  6 Avril 1973 : Les locaux  7 & 9 rue St Germain l’Auxerrois ont été acquis par feu Albert CHASSAGNON, avec un droit de passage par le 5 rue St Germain l'Auxerrois. D'où la clause suivante valide dans les baux de l'ANGELUS quand elle loue ses locaux, ou de l'ANGELUS quand elle dispose de ses locaux 
 (cf. [contrat de vente de 1973](https://github.com/Arnold7829/BISTO/files/12179539/RCP_9auxerrois.pdf))
@@ -52,6 +52,18 @@ Les clés du 1er étage et du 3e étage n'étaient pas disponibles, puisque les 
 Pas de clé sur le 2e étage, mais un digicode.
 
 *À savoir :* $\textcolor{gold}{\textrm{Monsieur et Madame CONTANT se sont installés un loft dans cet ensemble immobilier de la rue St Germain l'Auxerrois au 7 et au 9 (5e et 6e étage)}}$
+
+#### Concernant le 5e étage
+
+C'est la pièce où BISTO détient ses archives, ainsi que les archives des sociétés familiales Albert CHASSAGNON
+
+- En particulier de TOBIS, JICA, COLOMBES SL, BISTO
+
+- En Janvier 2021, Arnold avait déposé une plainte pour vol d'Archive, et fait faire un constant des archives qui étaient restées
+[Constat_Proesing_199013Doc3543125Du04032021.pdf](https://github.com/Arnold29570/BISTO/files/12212781/199013Doc3543125Du04032021.pdf)
+
+- finJuillet 2023 : Evelyne indique dans l'Email où elle annonce qu'elle va réaliser l'expulsion qu'il n'y a «que de très vieilles et poussiéreuses archives de notre père ou de sociétés familiales». Or il y a en particulier les livres de la sociétés JICA GESTION 
+
 
 ### Pièces du contentieux
 
@@ -76,5 +88,11 @@ Pas de clé sur le 2e étage, mais un digicode.
 
 30 juillet 2023 : Email d'Evelyne intitulé «BISTO SANS DROIT NI TITRE» dans lequel Evelyne indique qes termes de mon précédent mail restent donc valables.
 [Email_Evelyne_BISTO SANS DROIT NI TITRE.pdf](https://github.com/Arnold29570/BISTO/files/12212379/Email_Evelyne_BISTO.SANS.DROIT.NI.TITRE.pdf)
+
+31 juillet 2023 : Email d'Evelyne intitulé L'ANGELUS/BISTO restitution des locaux, dans lequel Evelyne indique que FONCIA ne se laissera pas impressionné par tes rodomontades, qui prouvent que tu es à court d’arguments, et qui, à l’inefficacité, ajoutent le ridicule.
+[Email_Evelyne_LANGELUSBISTO restitution des locaux.pdf](https://github.com/Arnold29570/BISTO/files/12212864/Email_Evelyne_LANGELUSBISTO.restitution.des.locaux.pdf)
+
+
+
 
 
