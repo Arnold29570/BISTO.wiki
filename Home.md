@@ -95,11 +95,16 @@ C'est la pièce où BISTO détient ses archives, ainsi que les archives des soci
 3 Aout 2023 : Email d'Arnold à Evelyne (en parrallèle d'un RAR) indiquant un changement de Canon de l'entrée du 5 au 5e étage après avoir constaté ne pas pouvoir rentrer dans les locaux 
 [Arnold_Evelyne_annonce_changementdecanon.pdf](https://github.com/Arnold29570/BISTO/files/12266403/Arnold_Evelyne_annonce_changementdecanon.pdf)
 
+3 août 2023 : RAR (envoyé le 7 Août) en parallèle de l'Email du 3 Août
+[RAR_Arnold_Evelyne_annonce_changementdecanon.pdf](https://github.com/Arnold29570/BISTO/files/12269174/RAR_Arnold_Evelyne_annonce_changementdecanon.pdf)
+
+
 3 Août 2023 : Email d'Evelyne demandant où est la clé d'entrée du 5 et se plaignant de détériorations de la porte
 [Email_evelyne_Arnold_Oulacle.pdf](https://github.com/Arnold29570/BISTO/files/12266401/Email_evelyne_Arnold_Oulacle.pdf)
 
 3 Août 2023 : Email d'Arnold à Evelyne indiquant que les Emails s'étaient croisés, et réaffirmant qu'il s'agissait de ne pas rentrer dans les locaux BISTO et encore moins de toucher aux document
 [Email_Arnold_Evelyne_Courrierscroises.pdf](https://github.com/Arnold29570/BISTO/files/12266413/Email_Arnold_Evelyne_Courrierscroises.pdf)
+
 
 4 Août 2023 : Email fleuve d'Evelyne à Arnold sur l'absence de purge (sans les justificatifs annoncés) et indiquant qu'Arnold avait rompu la trève de l'été
 [Evelyne_Arnold_mentionMeCHEVREUX.pdf](https://github.com/Arnold29570/BISTO/files/12266421/Evelyne_Arnold_mentionMeCHEVREUX.pdf)
